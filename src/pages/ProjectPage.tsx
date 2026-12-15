@@ -31,11 +31,13 @@ function ProjectPage() {
                        View Repository
                 </a>}
 
+                <hr />
+
                 <h2>PROBLEM:</h2>
-                <p>{project.problem}</p>
+                <h3>{project.problem}</h3>
             
                 <h2>SOLUTION:</h2>
-                <p>{project.solution}</p>
+                <h3>{project.solution}</h3>
             </div>
         </main>
     )

@@ -19,7 +19,7 @@
     display: flex;
     flex-direction: column;
     padding: 1rem;
-    max-width: 25vw;
+    max-width: 35vw;
     text-align: left;
     justify-self: center;
 }
@@ -36,6 +36,7 @@
 }
 
 .hero-button {
+    text-align: center;
     font-size: 1.1rem;
     color: var(--text);
     padding: 0.75rem 1rem;

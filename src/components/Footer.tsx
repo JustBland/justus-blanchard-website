@@ -18,7 +18,11 @@ function Footer() {
                         LinkedIn
                     </a>
                     
-                    <button className="footer-button">justbland8@gmail.com</button>
+                    <a className="footer-button"
+                        href='mailto:justbland8@gmail.com'
+                        target="_blank">
+                            Email
+                    </a>
                     
                     <a className="footer-button"
                        href={resume}

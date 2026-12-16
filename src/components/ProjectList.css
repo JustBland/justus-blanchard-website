@@ -6,3 +6,10 @@
     gap: 3rem;
     align-items: stretch;
 }
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .project-list {
+        grid-template-columns: 1fr;
+    }
+}

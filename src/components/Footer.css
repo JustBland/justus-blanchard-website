@@ -40,3 +40,20 @@ p {
     margin-top: 2rem;
     margin-bottom: 0;
 }
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .footer {
+        text-align: center;
+    }
+    
+    .footer-button-group {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-button {
+        padding: 0.5rem 0rem;
+        color: var(--accent)
+    }
+}

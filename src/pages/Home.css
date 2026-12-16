@@ -13,3 +13,14 @@
 .contents h1 {
     margin-top: 3rem;
 }
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .home-page {
+        margin-bottom: 1rem;
+    }
+    
+    .contents h1 {
+        text-align: center;
+    }
+}

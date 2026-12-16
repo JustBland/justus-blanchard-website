@@ -43,3 +43,10 @@
     color: var(--accent);
     text-decoration: none;
 }
+
+/* Mobile devices */
+@media (max-width: 768px) {
+    .writing-details {
+        margin: 0rem 1rem;
+    }
+}
